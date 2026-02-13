@@ -1,0 +1,7 @@
+Sequence for specimen placing:
+1) heater relay turns on 300 sec before half time and turns off after 300 sec
+2) aroma diffuser relay turns on at half time and turns off after 1 sec
+3) Motor pulls lid and turns off after 3 seconds
+
+
+87654321
